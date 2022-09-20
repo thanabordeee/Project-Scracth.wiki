@@ -22,21 +22,21 @@
 นายธนบดี ศรไชย (Project Manager)
 ทำหน้าที่ในส่วนของการเตรียมการนำเสนอและการนัดพูดคุย
 
-![3924](https://user-images.githubusercontent.com/110457187/191279831-8a6ca2ed-6dce-4809-99e8-916d5935c96e.jpg)
+![3920](https://user-images.githubusercontent.com/110457187/191280717-af786539-f6be-45d7-91c6-10e02862cab0.jpg)
 
 นายอดิศร สันเจริญ (Designer)
 ทำหน้าที่ออกแบบตัวละครด่าน และพวก graphic ต่างๆในเกม
 
-![D25F42F3-095A-4EE5-8B6F-B0D971D8B2B3](https://user-images.githubusercontent.com/110457187/191189497-bb75b73b-500f-4eed-ab24-4f52cd0e43e8.jpg)
+![D25F42F3-095A-4EE5-8B6F-B0D971D8B2B3](https://user-images.githubusercontent.com/110457187/191280772-de2124e0-a95c-4cc9-be06-9010e61da0f2.jpg)
 
 
 นางสาวปวีณนุช เพราะสุนทร (Programmer)
 ทำหน้าที่เขียนโค้ดส่วนที่เป็นฉากหลังของตัวเกม
 
-![S__17145860](https://user-images.githubusercontent.com/110457187/191189593-f47018b4-86c1-4e43-8aee-73aaa7aa2898.jpg)
+![S__17145860](https://user-images.githubusercontent.com/110457187/191280821-1adbdd47-1596-426b-a3c9-7f51eb7baa6d.jpg)
 
 นายปัณณวิชญ์ เศรษฐสิริวาญิช (Programmer)
 ทำหน้าที่เขียนโค้ดส่วนที่เป็น sprite ของตัวเกม
 
-![31915](https://user-images.githubusercontent.com/110457187/191189557-3c49a66e-0d71-4e43-9065-eb166c7f8f07.jpg)
+![31915](https://user-images.githubusercontent.com/110457187/191280870-3854bcfb-306a-4ec9-98d3-ff75bb5353a9.jpg)
 
