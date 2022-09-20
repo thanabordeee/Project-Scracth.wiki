@@ -18,9 +18,16 @@
 
 - ผู้จัดทำ
 นายธนบดี ศรไชย (Project Manager)
-![D25F42F3-095A-4EE5-8B6F-B0D971D8B2B3](https://user-images.githubusercontent.com/110457187/191189497-bb75b73b-500f-4eed-ab24-4f52cd0e43e8.jpg)
+
 นายอดิศร สันเจริญ (Designer)
-![S__17145860](https://user-images.githubusercontent.com/110457187/191189593-f47018b4-86c1-4e43-8aee-73aaa7aa2898.jpg)
+
+![D25F42F3-095A-4EE5-8B6F-B0D971D8B2B3](https://user-images.githubusercontent.com/110457187/191189497-bb75b73b-500f-4eed-ab24-4f52cd0e43e8.jpg)
+
 นางสาวปวีณนุช เพราะสุนทร (Programmer)
-![31915](https://user-images.githubusercontent.com/110457187/191189557-3c49a66e-0d71-4e43-9065-eb166c7f8f07.jpg)
+
+![S__17145860](https://user-images.githubusercontent.com/110457187/191189593-f47018b4-86c1-4e43-8aee-73aaa7aa2898.jpg)
+
 นายปัณณวิชญ์ เศรษฐสิริวาญิช (Programmer)
+
+![31915](https://user-images.githubusercontent.com/110457187/191189557-3c49a66e-0d71-4e43-9065-eb166c7f8f07.jpg)
+
