@@ -22,8 +22,7 @@
 นายธนบดี ศรไชย (Project Manager)
 ทำหน้าที่ในส่วนของการเตรียมการนำเสนอและการนัดพูดคุย
 
-![image](https://user-images.githubusercontent.com/110457187/191274482-ee81bf59-1954-462a-be1d-3c2359b53880.png)
-
+![3917](https://user-images.githubusercontent.com/110457187/191274988-e4ab7e3d-ae9b-4e30-b845-4b84f367d47b.jpg)
 
 นายอดิศร สันเจริญ (Designer)
 ทำหน้าที่ออกแบบตัวละครด่าน และพวก graphic ต่างๆในเกม
