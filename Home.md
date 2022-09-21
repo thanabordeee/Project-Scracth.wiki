@@ -8,6 +8,9 @@
 - วิธีการเข้าใช้
 สามารถเข้าเล่นเกมได้ที่ -https://scratch.mit.edu/projects/729029997/
 
+![image](https://user-images.githubusercontent.com/110457187/191501210-fc20db40-9923-4fb6-b043-fd8b0041e177.png)
+
+
 - วิธีเล่น
 
 ![image](https://user-images.githubusercontent.com/110457187/191186698-62f146be-614b-43ff-93c1-f58ac36300e3.png)
